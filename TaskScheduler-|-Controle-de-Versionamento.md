@@ -1,0 +1,1 @@
+Regras gerais para o controle de versões do projeto TaskScheduler: 
