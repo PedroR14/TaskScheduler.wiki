@@ -1,0 +1,1 @@
+Modelo de interface inicial do TaskScheduler:
