@@ -8,7 +8,7 @@ Vamos utilizar o padrão **DAO (Data Access Object)** durante o desenvolvimento 
 
 **Controle de Versionamento:**
 
-Através do GitHub, utilizaremos de metas e labels para organizar e manter o controle do projeto atualizado. 
+Através do GitHub, utilizaremos de boas práticas criando metas, fazendo uso de labels e 1 commit por issue para organizar e manter o controle do projeto atualizado. 
 
 **Testes:**
 
